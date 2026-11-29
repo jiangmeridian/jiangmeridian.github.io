@@ -1314,4 +1314,19 @@
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-50.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/sports-massage.html</loc>
+    <image:image><image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc></image:image>
+    <image:image><image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/sports-massage.html</loc>
+    <image:image><image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc></image:image>
+    <image:image><image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/sports-massage.html</loc>
+    <image:image><image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc></image:image>
+    <image:image><image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc></image:image>
+  </url>
 </urlset>
