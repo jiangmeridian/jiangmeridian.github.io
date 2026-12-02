@@ -1,2 +1,2 @@
-# jiangmeridian.github.io
-江瑞玲經絡調理｜個人品牌官方網站
+# Jiang Meridian Wellness
+V4.2 · Traditional Chinese / English / Japanese

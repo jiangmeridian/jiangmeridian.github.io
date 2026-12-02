@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://jiangmeridian.github.io/</loc>
     <image:image>
@@ -17,11 +17,23 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/about.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -38,6 +50,12 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/press.html</loc>
@@ -52,6 +70,9 @@
     </image:image>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -68,6 +89,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/push.html</loc>
@@ -82,6 +106,9 @@
     </image:image>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -98,11 +125,20 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/push.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/services.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/push.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -152,12 +188,21 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/faq.html</loc>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/booking.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/privacy.html</loc>
@@ -173,6 +218,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-06.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/knowledge-massage-pressure.html</loc>
@@ -185,11 +233,23 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-08.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/knowledge-standing-leg-foot.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -227,11 +287,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-15.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/knowledge-knead-rhythm.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -239,11 +305,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-17.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/knowledge-pluck-contact.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -269,6 +341,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-22.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/knowledge-arm-hand-rest.html</loc>
@@ -292,6 +367,15 @@
     <loc>https://jiangmeridian.github.io/knowledge-calf-ankle-activity.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-26.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -322,6 +406,15 @@
     <loc>https://jiangmeridian.github.io/knowledge-foot-care-shoes.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-31.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -455,6 +548,12 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/</loc>
@@ -473,17 +572,35 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/en/about.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/portrait.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/about.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -500,6 +617,12 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/techniques.html</loc>
@@ -514,6 +637,12 @@
     </image:image>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -530,6 +659,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/press.html</loc>
@@ -544,6 +676,9 @@
     </image:image>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -560,6 +695,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knead.html</loc>
@@ -574,6 +712,9 @@
     </image:image>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -590,6 +731,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/push.html</loc>
@@ -604,6 +748,9 @@
     </image:image>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -620,6 +767,9 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/push.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/pluck.html</loc>
@@ -635,17 +785,32 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/push.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/en/services.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/push.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/services.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/push.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -677,6 +842,12 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/videos.html</loc>
@@ -695,6 +866,12 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/pluck.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/en/faq.html</loc>
@@ -704,9 +881,15 @@
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/en/booking.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/booking.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/en/privacy.html</loc>
@@ -779,11 +962,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-06.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-four-touch.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-06.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -803,11 +992,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-08.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-palm-fingertip.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-08.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -815,11 +1010,29 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-09.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-standing-leg-foot.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -887,11 +1100,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-15.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-press-rhythm.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-15.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -899,11 +1118,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-16.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-knead-rhythm.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -911,11 +1136,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-17.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-push-direction.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-17.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -923,11 +1154,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-18.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-pluck-contact.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -971,11 +1208,17 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-22.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-back-contact.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-22.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1019,11 +1262,29 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-26.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-calf-ankle-activity.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-26.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1079,11 +1340,29 @@
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-31.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/knowledge-foot-care-shoes.html</loc>
     <image:image>
       <image:loc>https://jiangmeridian.github.io/assets/journal/cover-31.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1316,17 +1595,242 @@
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/sports-massage.html</loc>
-    <image:image><image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc></image:image>
-    <image:image><image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc></image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/en/sports-massage.html</loc>
-    <image:image><image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc></image:image>
-    <image:image><image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc></image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jiangmeridian.github.io/ja/sports-massage.html</loc>
-    <image:image><image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc></image:image>
-    <image:image><image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc></image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/knead.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/journal/cover-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/real-work.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-standing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/portraits.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-standing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/work-back-palms.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://jiangmeridian.github.io/assets/real/back-04.webp</video:thumbnail_loc>
+      <video:title>背部雙掌交替接觸</video:title>
+      <video:description>畫面可見雙掌在背部交替接觸及移動。</video:description>
+      <video:content_loc>https://jiangmeridian.github.io/assets/real/back-04.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/work-back-contact.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://jiangmeridian.github.io/assets/real/back-06.webp</video:thumbnail_loc>
+      <video:title>背部掌面與屈指接觸</video:title>
+      <video:description>畫面可見掌面接觸及屈指形狀的變化。</video:description>
+      <video:content_loc>https://jiangmeridian.github.io/assets/real/back-06.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/real-work.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-standing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/portraits.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-standing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/work-back-palms.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://jiangmeridian.github.io/assets/real/back-04.webp</video:thumbnail_loc>
+      <video:title>Alternating palm contact on the back</video:title>
+      <video:description>The clip shows alternating palm contact and movement on the back.</video:description>
+      <video:content_loc>https://jiangmeridian.github.io/assets/real/back-04.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/work-back-contact.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://jiangmeridian.github.io/assets/real/back-06.webp</video:thumbnail_loc>
+      <video:title>Palm and bent-finger contact on the back</video:title>
+      <video:description>The clip shows changes between palm contact and a bent-finger hand shape.</video:description>
+      <video:content_loc>https://jiangmeridian.github.io/assets/real/back-06.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/real-work.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-standing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/leg-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/ankle-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/foot-contact.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/portraits.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-seated.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-standing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/jiang-portrait.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/work-back-palms.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-04.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://jiangmeridian.github.io/assets/real/back-04.webp</video:thumbnail_loc>
+      <video:title>背中への両手の交互の接触</video:title>
+      <video:description>背中に両手のひらが交互に触れ、移動する様子が見られます。</video:description>
+      <video:content_loc>https://jiangmeridian.github.io/assets/real/back-04.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/work-back-contact.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/real/back-06.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://jiangmeridian.github.io/assets/real/back-06.webp</video:thumbnail_loc>
+      <video:title>背中への手のひらと曲げた指の接触</video:title>
+      <video:description>手のひらでの接触と、指を曲げた手の形の変化が見られます。</video:description>
+      <video:content_loc>https://jiangmeridian.github.io/assets/real/back-06.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
   </url>
 </urlset>
