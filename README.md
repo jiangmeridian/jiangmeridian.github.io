@@ -1,2 +1,2 @@
 # Jiang Meridian Wellness
-V4.2 · Traditional Chinese / English / Japanese
+V4.3 · Traditional Chinese / English / Japanese · Gallery and brand portraits
