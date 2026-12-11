@@ -1824,4 +1824,40 @@
       <video:duration>21</video:duration>
     </video:video>
   </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/abdominal-massage.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/brand-portraits/preparation.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/prenatal-massage.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/brand-portraits/conversation.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/abdominal-massage.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/brand-portraits/preparation.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/en/prenatal-massage.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/brand-portraits/conversation.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/abdominal-massage.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/brand-portraits/preparation.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jiangmeridian.github.io/ja/prenatal-massage.html</loc>
+    <image:image>
+      <image:loc>https://jiangmeridian.github.io/assets/brand-portraits/conversation.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>
